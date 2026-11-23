@@ -1,4 +1,4 @@
-# Generates app.ico (accent rounded square with equalizer bars). Run once: powershell -File tools\make-icon.ps1
+# Generates assets\app.ico (accent rounded square with equalizer bars). Run once: powershell -File scripts\make-icon.ps1
 Add-Type -AssemblyName System.Drawing
 $root = Split-Path $PSScriptRoot -Parent
 $sizes = 16, 32, 48, 256
@@ -41,5 +41,5 @@ foreach ($p in $pngs) {
     $offset += $data.Length
 }
 foreach ($p in $pngs) { $w.Write($p[1]) }
-[IO.File]::WriteAllBytes((Join-Path $root 'app.ico'), $out.ToArray())
-Write-Host "Wrote app.ico"
+[IO.File]::WriteAllBytes((Join-Path $root 'assets\app.ico'), $out.ToArray())
+Write-Host "Wrote assets\app.ico"

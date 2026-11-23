@@ -1,3 +1,7 @@
 target/
 dist/
 installer/*.exe
+
+# local convenience launchers (the real build entry point is scripts/build-release.ps1)
+/build_local.bat
+/build_installer.bat

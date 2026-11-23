@@ -1,7 +1,7 @@
 # Builds Music Finder at the version in Cargo.toml.
-#   powershell -ExecutionPolicy Bypass -File tools\build-release.ps1                          -> dist\MusicFinder.exe + dist\MusicFinder-Setup-<version>.exe
-#   powershell -ExecutionPolicy Bypass -File tools\build-release.ps1 -ExeOnly                 -> dist\MusicFinder.exe only
-#   powershell -ExecutionPolicy Bypass -File tools\build-release.ps1 -InstallerDir installer  -> installer goes to installer\
+#   powershell -ExecutionPolicy Bypass -File scripts\build-release.ps1                          -> dist\MusicFinder.exe + dist\MusicFinder-Setup-<version>.exe
+#   powershell -ExecutionPolicy Bypass -File scripts\build-release.ps1 -ExeOnly                 -> dist\MusicFinder.exe only
+#   powershell -ExecutionPolicy Bypass -File scripts\build-release.ps1 -InstallerDir installer  -> installer goes to installer\
 # Needs Rust (cargo); the installer also needs Inno Setup 6 or 7 (winget install JRSoftware.InnoSetup).
 param(
     [string]$InstallerDir = 'dist',

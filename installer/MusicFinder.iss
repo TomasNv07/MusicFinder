@@ -1,4 +1,4 @@
-; Music Finder installer (Inno Setup 6/7). Build with tools\build-release.ps1, or:
+; Music Finder installer (Inno Setup 6/7). Build with scripts\build-release.ps1, or:
 ;   ISCC.exe installer\MusicFinder.iss /DAppVersion=1.0.0
 ; Per-user install (no admin rights). The exe is self-contained, so nothing else is downloaded.
 
@@ -24,7 +24,7 @@ ArchitecturesInstallIn64BitMode=x64compatible
 MinVersion=10.0
 OutputDir=..\dist
 OutputBaseFilename=MusicFinder-Setup-{#AppVersion}
-SetupIconFile=..\app.ico
+SetupIconFile=..\assets\app.ico
 UninstallDisplayIcon={app}\{#AppExe}
 UninstallDisplayName={#AppName}
 Compression=lzma2/max

@@ -2,6 +2,11 @@
 name = "music-finder"
 version = "1.0.0"
 edition = "2024"
+description = "Identify the song playing on your PC and open it on YouTube or Spotify"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/TomasNv07/MusicFinder"
+readme = "README.md"
+keywords = ["music", "shazam", "song-recognition", "windows"]
 
 [dependencies]
 cpal = "0.17"
